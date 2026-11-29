@@ -40,7 +40,7 @@ To take a recommendation off the list, set its value to `"hidden"` or `"declined
 ## How to edit a link
 
 1. Open `links.json` on GitHub and click the pencil (Edit) icon.
-2. Change the URL next to the id, add a new `"id": "https://..."` line, or set the value to `"hidden"`/`"declined"` (see below). Mind the commas: every line except the last one in `links` ends with a comma.
+2. Change the URL next to the id, add a new `"id": "https://..."` line, or set the value to `"hidden"`/`"declined"` (see "Hiding a recommendation" above). Mind the commas: every line except the last one in `links` ends with a comma.
 3. Update `"updated"` to today's date.
 4. Commit to `main`. GitHub Pages republishes within a minute or two. Phones pick it up the next time the app refreshes, within about a day.
 
