@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "links": {
     "swap_shampooandconditioner_liv_shampoobar": "https://livnature.com/products/liv-nature-unscented-shampoo-bar-fragrance-free-for-normal-hair-plant-based-ingredients-safe-for-scalp-sensitivities-psoriasis-dandruff-and-itchy-scalp-made-in-usa-travel-size-1-pack",
     "swap_shampooandconditioner_liv_conditionerbar": "https://livnature.com/products/liv-nature-fragrance-free-conditioner-bar-detangle-moisturize-hypoallergenic-gentle-safe-sensitive-scalp-psoriasis-unscented-plastic-free-made-in-usa",
@@ -14,6 +14,9 @@
     "swap_shampooandconditioner_attitude_extragentleshampoo": "https://attitudeliving.com/products/extra-gentle-shampoo?variant=46393477398841",
     "swap_shampooandconditioner_attitude_extragentleconditioner": "https://attitudeliving.com/products/extra-gentle-conditioner?variant=46393462980921",
     "swap_shampooandconditioner_plaine_unscentedshampoo": "https://plaineproducts.com/products/shampoo?variant=41988740349975",
-    "swap_shampooandconditioner_plaine_unscentedconditioner": "https://plaineproducts.com/products/conditioner?variant=41988742217751"
+    "swap_shampooandconditioner_plaine_unscentedconditioner": "https://plaineproducts.com/products/conditioner?variant=41988742217751",
+    "swap_bodylotion_attitude_sensitiveskinunscented": "https://attitudeliving.com/products/body-lotion-sensitive-skin?variant=46393452822841",
+    "swap_bodylotion_begreen_unscentedbodylotion": "https://begreenbathandbody.com/products/body-lotion?variant=39550799511633",
+    "swap_bodylotion_plaine_unscentedbodylotion": "https://plaineproducts.com/products/body-lotion?variant=41988744347671"
   }
 }
